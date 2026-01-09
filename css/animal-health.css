@@ -1,0 +1,382 @@
+/* ========================
+   Hero Section
+======================== */
+.animal-hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("../images/IMG-20250526-WA0010.jpg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.animal-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.animal-hero p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.5;
+}
+
+/* ========================
+   Header
+======================== */
+.main-header {
+  background: #fff;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.main-nav li {
+  position: relative;
+}
+
+.nav-link {
+  color: rgba(0,0,0,0.7);
+  padding: 8px 12px;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: orange;
+  background-color: #ffe5cc;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  min-width: 180px;
+  list-style: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: #ffe5cc;
+  color: orange;
+}
+
+/* Optional dropdown icon */
+.dropdown-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+}
+
+/* ========================
+   About Section
+======================== */
+.about {
+  padding: 50px 20px;
+}
+
+.about-content {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-image,
+.about-text {
+  flex: 0.4;
+}
+
+.about-image img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-image,
+  .about-text {
+    width: 100%;
+  }
+  .about-text h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ========================
+   Services Section
+======================== */
+.services {
+  padding: 50px 20px;
+}
+
+.services h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #00aaff;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  flex: 1 1 250px;
+  max-width: 300px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #00aaff;
+}
+
+.card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+/* ========================
+   CTA
+======================== */
+.cta {
+  background: #00aaff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.cta .btn {
+  background: #fff;
+  color: #00aaff;
+  font-size: 1.1rem;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.cta .btn:hover {
+  background: #008ecc;
+  color: #fff;
+}
+
+/* ========================
+   Gallery
+======================== */
+.gallery {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.gallery-slider {
+  overflow: hidden;
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gallery-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.gallery-track img {
+  flex-shrink: 0;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+@media (min-width: 600px) {
+  .gallery-track img {
+    width: 50%;
+  }
+}
+
+@media (min-width: 900px) {
+  .gallery-track img {
+    width: 33.33%;
+  }
+}
+
+/* ========================
+   Footer
+======================== */
+.custom-footer {
+  background: #000;
+  color: #fff;
+  padding: 15px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  max-width: 80px;
+}
+
+.footer-info {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.footer-info a {
+  color: orange;
+  text-decoration: none;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+}
+
+.footer-name {
+  font-size: 1rem;
+  font-weight: bold;
+  color: orange;
+  margin-bottom: 3px;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+  .footer-logo {
+    margin-bottom: 5px;
+  }
+}
+
+/* ========================
+   Responsive Adjustments
+======================== */
+@media (max-width: 1024px) {
+  .animal-hero h1 {
+    font-size: 2.2rem;
+  }
+  .animal-hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .animal-hero {
+    padding: 70px 15px;
+  }
+  .animal-hero h1 {
+    font-size: 1.9rem;
+  }
+  .services {
+    padding: 30px 15px;
+  }
+  .card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .animal-hero {
+    padding: 60px 15px;
+  }
+  .animal-hero h1 {
+    font-size: 1.6rem;
+  }
+  .animal-hero p {
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  .cta .btn {
+    padding: 10px 22px;
+    font-size: 1rem;
+  }
+}

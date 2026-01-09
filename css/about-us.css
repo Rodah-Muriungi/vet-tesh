@@ -1,0 +1,436 @@
+/* ========================
+   Reset & Base
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body, html {
+  background-color: #ffffff !important;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ========================
+   Header
+======================== */
+.main-header {
+  background: #fff;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+}
+
+.main-nav li {
+  position: relative;
+}
+
+.nav-link,
+.cta-button {
+  padding: 8px 12px;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+/* Normal links */
+.nav-link {
+  color: rgba(0,0,0,0.7);
+}
+
+.nav-link:hover {
+  color: orange;
+  background-color: #ffe5cc;
+}
+
+/* Call-to-action button */
+.cta-button {
+  background: #cc5500;
+  color: #fff;
+  font-weight: bold;
+}
+
+.cta-button:hover {
+  background: #fff;
+  color: #cc5500;
+  border: 1px solid #cc5500;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 10px 0;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  list-style: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: #ffe5cc;
+  color: orange;
+}
+
+.dropdown-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+}
+
+/* Show dropdown on hover (fallback if JS fails) */
+nav ul li:hover > .dropdown-menu {
+  display: block;
+}
+
+/* ========================
+   About Hero Section
+======================== */
+.about-section {
+  background: url('../images/flash-dantz-AlxJrnhfDsQ-unsplash.jpg') no-repeat center center/cover;
+  height: 50vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(50, 50, 50, 0.8);
+}
+
+.about-text {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+  padding: 2rem;
+}
+
+.about-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn-request {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #ff6b00;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.btn-request:hover {
+  background-color: #e55d00;
+}
+
+/* ========================
+   Custom Headings
+======================== */
+.custom-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 20px;
+  background: #fff;
+  gap: 20px;
+}
+
+.custom-heading {
+  flex: 1;
+  text-align: center;
+}
+
+.custom-heading.left { text-align: left; }
+.custom-heading.right { text-align: right; }
+
+.custom-heading h5 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.custom-heading p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #555;
+}
+
+/* ========================
+   Clinic History
+======================== */
+.clinic-history-section {
+  background-color: #fff;
+  margin-top: 50px;
+}
+
+.clinic-history-container {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 500px;
+}
+
+.clinic-text,
+.clinic-image {
+  flex: 1 1 50%;
+}
+
+.clinic-text {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #333;
+}
+
+.clinic-text h2 {
+  font-size: 2rem;
+  color: #14532d;
+  margin-bottom: 1rem;
+}
+
+.clinic-text p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.clinic-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .clinic-history-container { flex-direction: column; }
+  .clinic-image { height: 300px; }
+}
+
+/* ========================
+   Mission & Vision
+======================== */
+.mission-vision-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 40px 0;
+  background: #fff;
+}
+
+.mv-image-wrapper {
+  flex: 1 1 50%;
+  min-height: 300px;
+}
+
+.mv-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mv-text {
+  flex: 1 1 50%;
+  padding: 40px;
+  background: #fff;
+}
+
+.mv-text h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  color: #001253;
+}
+
+.mv-text p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .mission-vision-section { flex-direction: column; }
+  .mv-text { padding: 20px; }
+}
+
+/* ========================
+   Fixed Background Stats
+======================== */
+.fixed-background-section {
+  position: relative;
+  background: url('../images/fix-b.jpg') center/cover fixed no-repeat;
+  min-height: 50vh;
+  padding: 100px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fixed-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(50, 50, 50, 0.8);
+}
+
+.stats-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  max-width: 900px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.stats div {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.stats span {
+  display: block;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .stats { flex-direction: column; }
+  .stats div { font-size: 1.3rem; }
+}
+
+/* ========================
+   Meet the Vet
+======================== */
+.meet-the-vet-section {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.vet-content h2 {
+  font-size: 2.5rem;
+  color: #001253;
+  margin-bottom: 10px;
+}
+
+.vet-content p {
+  font-size: 1.5rem;
+  color: #00aaff;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .vet-content h2 { font-size: 2rem; }
+  .vet-content p { font-size: 1.2rem; }
+  .meet-the-vet-section { padding: 40px 15px; }
+}
+
+/* ========================
+   Footer
+======================== */
+.custom-footer {
+  background: #000;
+  color: #fff;
+  padding: 15px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  max-width: 80px;
+}
+
+.footer-info {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.footer-info a {
+  color: orange;
+  text-decoration: none;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+}
+
+.footer-name {
+  font-size: 1rem;
+  font-weight: bold;
+  color: orange;
+  margin-bottom: 3px;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}

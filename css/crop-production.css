@@ -1,0 +1,197 @@
+/* -------------------- Reset & Base -------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* -------------------- Header -------------------- */
+.main-header {
+  background-color: #fff;
+  padding: 1rem 0;
+}
+
+.header-container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.logo {
+  height: 50px;
+}
+
+.main-nav a {
+  color: rgba(0, 0, 0, 0.8);
+  background-color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+  background-color: #ffe5cc;
+  color: rgba(255, 102, 0, 0.8);
+}
+
+/* ---------- Hero Banner ---------- */
+.hero-banner {
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Sidebar ---------- */
+aside {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+aside h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+aside a {
+  color: #2563eb; /* blue links */
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+aside a:hover {
+  color: #1e40af; /* darker blue on hover */
+}
+
+/* Dropdown inside sidebar */
+aside .group a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- Product Grid ---------- */
+main h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+main .grid > div {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+main .grid > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+main img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 15px;
+}
+
+main a {
+  color: #2563eb;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+main a:hover {
+  color: #1e40af;
+}
+
+/* ---------- Footer ---------- */
+.custom-footer {
+  background: #111;
+  color: #eee;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-top {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-logo {
+  height: 60px;
+}
+
+.footer-info {
+  flex: 1;
+}
+
+.footer-name {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.footer-contact {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer-contact a {
+  color: #90ee90; /* light green accent */
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  aside {
+    margin-bottom: 30px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo {
+    margin-bottom: 10px;
+  }
+}

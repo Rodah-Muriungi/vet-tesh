@@ -1,0 +1,312 @@
+/* ========================
+   Reset & Base
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* ========================
+   Header
+======================== */
+.main-header {
+  background: #fff;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+}
+
+.main-nav li { position: relative; }
+
+.nav-link {
+  color: rgba(0,0,0,0.7);
+  padding: 8px 12px;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: orange;
+  background-color: #ffe5cc;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 10px 0;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  list-style: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: #ffe5cc;
+  color: orange;
+}
+
+.dropdown-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+}
+.hero-section {
+  position: relative;
+  height: 60vh;
+  background: url("../images/WhatsApp Image 2025-05-23 at 18.25.07_04af8956.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero-section .content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.hero-section h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.hero-section .farming {
+  color: #fff;
+  font-weight: bold;
+}
+
+.hero-section .excellency {
+  color: #ff6600;
+  font-weight: bold;
+}
+
+/* ========================
+   Custom Headings
+======================== */
+.custom-heading-row {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 20px;
+}
+
+.custom-heading {
+  flex: 1;
+  text-align: center;
+}
+
+.custom-heading.left { text-align: left; }
+.custom-heading.right { text-align: right; }
+
+.custom-heading h5 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.custom-heading p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* -------------------- Contact Info -------------------- */
+.contact-info {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 40px auto;
+  gap: 20px;
+  padding: 0 15px;
+}
+
+.info-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1 1 280px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.info-box h3 {
+  margin-bottom: 10px;
+  color:  #32cd32; 
+  font-size: 1.3rem;
+}
+
+.info-box p {
+  font-size: 1rem;
+  color: #333;
+}
+
+.info-box a {
+  color:  #32cd32; 
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.info-box a:hover {
+  color: #ff6600;
+  text-decoration: underline;
+}
+
+/* -------------------- Map -------------------- */
+.map-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  display: block;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 768px) {
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info-box {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .map-container {
+    margin: 20px auto;
+  }
+}
+
+
+
+/* ========================
+   Footer
+======================== */
+.custom-footer {
+  background: #000;
+  color: #fff;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 900px;
+  width: 100%;
+}
+
+.footer-logo { max-width: 80px; }
+
+.footer-info {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.footer-info a {
+  color: orange;
+  text-decoration: none;
+}
+
+.footer-info a:hover { text-decoration: underline; }
+
+.footer-name {
+  font-size: 1rem;
+  font-weight: bold;
+  color: orange;
+  margin-bottom: 5px;
+}
+
+.footer-contact span { margin: 0 5px; }
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  .footer-info { text-align: center; }
+  .footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
